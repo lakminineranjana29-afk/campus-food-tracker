@@ -58,3 +58,4 @@ INSERT INTO listings (vendor_id,title,description,ingredients,allergens,safety_c
  (2,'Rice & Curry Packs','Chicken curry, dhal and vegetables.','Rice, chicken, dhal, coconut milk, spices','Milk',1,'Business Canteen - Back Door',12,12,NOW()-INTERVAL 1 HOUR,NOW()+INTERVAL 3 HOUR,NOW(),NOW()+INTERVAL 2 HOUR),
  (2,'Egg Sandwiches','Freshly made, individually wrapped.','Bread, egg, mayonnaise, lettuce','Eggs,Gluten',1,'Applied Canteen - Second Door',8,8,NOW()-INTERVAL 2 HOUR,NOW()+INTERVAL 90 MINUTE,NOW(),NOW()+INTERVAL 60 MINUTE),
  (2,'Vegetable Fried Rice','Leftover from the seminar lunch.','Rice, carrot, leeks, cabbage, soy sauce','Soy',1,'Business Canteen - Back Door',20,20,NOW()-INTERVAL 30 MINUTE,NOW()+INTERVAL 3 HOUR,NOW(),NOW()+INTERVAL 2 HOUR);
+
