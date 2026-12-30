@@ -1,5 +1,5 @@
 # Campus Food Surplus & Donation Tracker
-ICT Expo 5.0 · TICT3153 Software Engineering · D.DL.N. Dissanayaka (2022/ICTS/24)
+TICT3153 Software Engineering · D.DL.N. Dissanayaka (2022/ICTS/24)
 
 Mobile-first web app where campus canteens and event hosts post surplus food and students/staff reserve portions privately, with food-safety rules, allergen information, live in-page updates and code-based pickup verification.
 
